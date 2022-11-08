@@ -1,0 +1,7 @@
+# Introduction
+EEG recordings are frequently contaminated by various physiological and non-physiological sources of activity, e.g., cardiac signals, eye movements and blinks, muscle activity, and head/cable movements. Removing these artifacts is a crucial step in producing noise-free signals prior to applying EEG source connectivity per se. Preprocessing is usually done manually (or semi-automatically), which is time consuming, user-dependent and impractical for clinical use. To overcome this roadblock, EEGLink integrates a fully automatic algorithm for preprocessing EEG signals. The algorithm, inspired from the Automagic algorithm [(Pedroni, Bahreini, and Langer 2019)], mainly combines linear filtering, amplitude-based adaptive thresholding, Blind Source Separation (BSS) and channel interpolation/rejection. The main objective of this module is to provide a “push button” algorithm that can automatically de-noise EEG signals recorded during resting-state or during cognitive tasks. 
+
+# How to run?
+By right clicking on a scalp signal or epoch, users could run the automatic pre-processing after customizing some parameters. 
+
+We also offered the possibility to run the pre-processing algorithm on many epochs with a single click (Right click on a subject - Preprocess - select epochs - Run). Ultimately, the pre-processed signal/epoch will be automatically added to the tree database.
