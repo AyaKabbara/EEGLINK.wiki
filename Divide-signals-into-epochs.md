@@ -10,3 +10,5 @@ Here, epochs are extracted time-locked to events of interest. The user should im
 * 	name, the name of the event
 The resultant epochs will be added automatically to the database tree so that users could access and plot easily. 
 
+# How to run?
+Right click on a scalp signal, then press 'divide signal into epochs' option from the contextual menu. 
