@@ -30,4 +30,4 @@ One can notice that the items integrated at the top-level software menubar were 
 
 A typical workflow in EEGLINK is to start by loading signals, dividing them into epochs, and preprocessing them. This will be followed by reconstructing the source signals and the underlying cortical brain networks. 
 After that, one can decide to conduct one of the study analysis: group analysis or dynamic analysis. 
-
+All these substeps will be detailed. 
