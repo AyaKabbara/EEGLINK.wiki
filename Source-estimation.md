@@ -34,6 +34,9 @@ Before solving the inverse solution, EEGLink finds the forward model using the b
 It is important to mention also that the default noise covariance used in the inverse solution is the identity matrix. However, it is more recommended to compute the noise covariance matrix using one of the recordings (Right click on an epoch - Compute the noise covariance matrix). 
 
 # How to run?
-### For a single epoch/signal: right click on the desired signal then reconstruct sources
-### For many epochs: right click on a subject, select reconstruct sources, choose epochs and run
-### For many subjects: right click on Subjects, select reconstruct sources, choose subjects' epochs and run
+### For a single epoch/signal: 
+right click on the desired signal then reconstruct sources
+### For many epochs: 
+right click on a subject, select reconstruct sources, choose epochs and run
+### For many subjects: 
+right click on Subjects, select reconstruct sources, choose subjects' epochs and run
