@@ -5,7 +5,7 @@ EEGLink supports some of the most commonly used EEG formats: raw (EGI), mat (Mat
 
 # Load single subject
 
-To load a single subject, one should simply select the extension of the data format and identify its location. Depending on the selected extension, the toolbox may ask the user to specify the location of the channel location file (Figure 3). Supported channel location files are xyz, sph, txt, elp, eps, loc. 
+To load a single subject, one should simply select the extension of the data format and identify its location. Depending on the selected extension, the toolbox may ask the user to specify the location of the channel location file. Supported channel location files are xyz, sph, txt, elp, eps, loc. 
 
 # Load a set of subjects
 
