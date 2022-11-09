@@ -18,4 +18,11 @@
 * Dynamic: Using a sliding window, consecutive connectivity matrices are computed. The sliding window length used in the dynamic connectivity assessment is automatically calculated in a way to guarantee a minimal sufficient number of cycles. Users have the possibility to choose an overlap percentage of the sliding window. After this step, all the generated connectivity matrices can be accessed in the database panel  and illustrated in the visualization panel. 
 
 # How to run?
-Click on a reconstucted signal/
+## For a single signal:
+Right click on a source reconstructed signal, then run the connectivity analysis after customizing the parameters. 
+
+## For many epochs:
+We also offered the possibility to run the connectivity analysis on many reconstructed epochs with a single click. To do that, right click on a subject then click on Connectivity, select epochs and run.
+
+## For many subjects:
+Right click on Subjects, then click on Connectivity, select subject epochs and run.
